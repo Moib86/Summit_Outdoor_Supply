@@ -1,0 +1,101 @@
+product_id,product_name,category,unit_cost,list_price,active_flag
+1,Alpine Tent 01,Camping,19.27,31.3,True
+2,Trail Sleeping Bag 02,Camping,37.2,68.25,True
+3,Summit Camping Stove 03,Camping,87.28,185.65,False
+4,Ridge Lantern 04,Camping,53.86,106.45,True
+5,Pioneer Camp Chair 05,Camping,177.55,300.05,False
+6,Alpine Tent 06,Camping,63.46,91.25,False
+7,Trail Sleeping Bag 07,Camping,25.21,49.35,True
+8,Summit Camping Stove 08,Camping,93.44,194.38,True
+9,Ridge Lantern 09,Camping,36.66,59.37,False
+10,Pioneer Camp Chair 10,Camping,42.7,82.07,True
+11,Alpine Tent 11,Camping,152.55,279.51,True
+12,Trail Sleeping Bag 12,Camping,53.61,86.72,False
+13,Summit Camping Stove 13,Camping,146.39,279.91,True
+14,Ridge Lantern 14,Camping,131.45,245.86,True
+15,Pioneer Camp Chair 15,Camping,55.02,102.33,False
+16,Alpine Tent 16,Camping,81.46,135.43,True
+17,Trail Sleeping Bag 17,Camping,120.06,194.7,True
+18,Summit Camping Stove 18,Camping,82.46,151.39,True
+19,Ridge Lantern 19,Camping,79.26,124.92,False
+20,Pioneer Camp Chair 20,Camping,123.51,227.6,True
+21,Alpine Backpack 01,Hiking,115.99,210.48,True
+22,Trail Trekking Poles 02,Hiking,107.22,165.3,False
+23,Summit Hydration Pack 03,Hiking,54.08,104.06,False
+24,Ridge Hiking Boots 04,Hiking,168.76,338.19,True
+25,Pioneer Headlamp 05,Hiking,97.83,164.14,True
+26,Alpine Backpack 06,Hiking,49.34,99.76,True
+27,Trail Trekking Poles 07,Hiking,153.19,263.37,True
+28,Summit Hydration Pack 08,Hiking,117.04,247.11,True
+29,Ridge Hiking Boots 09,Hiking,149.68,289.1,True
+30,Pioneer Headlamp 10,Hiking,126.14,197.1,True
+31,Alpine Backpack 11,Hiking,27.53,41.92,True
+32,Trail Trekking Poles 12,Hiking,145.09,236.42,False
+33,Summit Hydration Pack 13,Hiking,104.29,181.73,True
+34,Ridge Hiking Boots 14,Hiking,42.74,68.19,True
+35,Pioneer Headlamp 15,Hiking,52.44,108.72,True
+36,Alpine Backpack 16,Hiking,118.82,164.92,False
+37,Trail Trekking Poles 17,Hiking,142.54,199.53,True
+38,Summit Hydration Pack 18,Hiking,61.99,100.31,True
+39,Ridge Hiking Boots 19,Hiking,162.9,279.59,True
+40,Pioneer Headlamp 20,Hiking,123.53,265.24,False
+41,Alpine Fishing Rod 01,Fishing,170.22,340.75,True
+42,Trail Tackle Box 02,Fishing,48.6,90.58,True
+43,Summit Reel 03,Fishing,97.78,204.96,True
+44,Ridge Fishing Net 04,Fishing,93.39,133.66,True
+45,Pioneer Waders 05,Fishing,140.99,230.11,False
+46,Alpine Fishing Rod 06,Fishing,146.6,296.07,False
+47,Trail Tackle Box 07,Fishing,45.5,65.8,True
+48,Summit Reel 08,Fishing,174.83,305.17,True
+49,Ridge Fishing Net 09,Fishing,156.42,219.04,True
+50,Pioneer Waders 10,Fishing,128.33,186.29,False
+51,Alpine Fishing Rod 11,Fishing,89.67,140.94,True
+52,Trail Tackle Box 12,Fishing,159.26,349.3,True
+53,Summit Reel 13,Fishing,89.74,150.85,True
+54,Ridge Fishing Net 14,Fishing,11.62,25.8,True
+55,Pioneer Waders 15,Fishing,152.73,297.21,True
+56,Alpine Fishing Rod 16,Fishing,126.8,261.2,True
+57,Trail Tackle Box 17,Fishing,51.51,87.37,True
+58,Summit Reel 18,Fishing,163.34,321.24,True
+59,Ridge Fishing Net 19,Fishing,155.52,264.33,False
+60,Pioneer Waders 20,Fishing,167.53,364.57,True
+61,Alpine Climbing Rope 01,Climbing,23.52,49.17,True
+62,Trail Harness 02,Climbing,59.16,125.62,True
+63,Summit Carabiner Set 03,Climbing,165.53,317.52,False
+64,Ridge Helmet 04,Climbing,143.76,229.53,True
+65,Pioneer Chalk Bag 05,Climbing,149.59,328.57,False
+66,Alpine Climbing Rope 06,Climbing,134.75,294.27,True
+67,Trail Harness 07,Climbing,131.39,281.05,True
+68,Summit Carabiner Set 08,Climbing,149.8,296.4,True
+69,Ridge Helmet 09,Climbing,68.52,129.63,True
+70,Pioneer Chalk Bag 10,Climbing,85.96,118.16,True
+71,Alpine Climbing Rope 11,Climbing,118.32,179.3,False
+72,Trail Harness 12,Climbing,144.06,212.13,False
+73,Summit Carabiner Set 13,Climbing,42.41,68.92,True
+74,Ridge Helmet 14,Climbing,27.06,42.61,True
+75,Pioneer Chalk Bag 15,Climbing,153.68,302.32,True
+76,Alpine Climbing Rope 16,Climbing,85.66,182.98,True
+77,Trail Harness 17,Climbing,52.84,104.03,True
+78,Summit Carabiner Set 18,Climbing,145.52,222.47,False
+79,Ridge Helmet 19,Climbing,71.23,121.39,False
+80,Pioneer Chalk Bag 20,Climbing,170.5,365.88,True
+81,Alpine Jacket 01,Apparel,11.57,15.86,True
+82,Trail Rain Pants 02,Apparel,163.98,365.14,True
+83,Summit Base Layer 03,Apparel,53.03,112.25,True
+84,Ridge Gloves 04,Apparel,76.98,133.64,True
+85,Pioneer Wool Socks 05,Apparel,33.67,74.49,True
+86,Alpine Jacket 06,Apparel,170.93,248.81,False
+87,Trail Rain Pants 07,Apparel,141.02,308.19,False
+88,Summit Base Layer 08,Apparel,28.38,56.54,True
+89,Ridge Gloves 09,Apparel,170.72,355.45,True
+90,Pioneer Wool Socks 10,Apparel,57.53,103.25,True
+91,Alpine Jacket 11,Apparel,82.19,126.24,True
+92,Trail Rain Pants 12,Apparel,179.18,287.52,True
+93,Summit Base Layer 13,Apparel,79.95,137.33,True
+94,Ridge Gloves 14,Apparel,12.95,28.86,True
+95,Pioneer Wool Socks 15,Apparel,114.24,247.51,True
+96,Alpine Jacket 16,Apparel,108.26,209.21,True
+97,Trail Rain Pants 17,Apparel,9.78,14.38,True
+98,Summit Base Layer 18,Apparel,175.6,299.89,True
+99,Ridge Gloves 19,Apparel,130.69,259.76,True
+100,Pioneer Wool Socks 20,Apparel,20.57,38.08,True

@@ -1,0 +1,301 @@
+return_id,order_item_id,return_date,return_quantity,return_reason
+1,11788,2026-08-18,2,Damaged
+2,4731,2026-03-12,1,Changed Mind
+3,8815,2025-09-13,1,Wrong Size
+4,9253,2026-08-18,3,Wrong Size
+5,538,2026-04-23,3,Changed Mind
+6,8323,2025-11-16,1,Changed Mind
+7,732,2025-12-31,1,Arrived Late
+8,4201,2025-04-28,1,Not as Described
+9,9557,2026-01-07,1,Wrong Size
+10,4962,2026-11-30,1,Wrong Size
+11,7469,2025-12-07,99,Wrong Size
+12,9625,2025-07-28,3,Arrived Late
+13,5980,2025-02-12,2,Damaged
+14,3294,2025-01-19,3,Wrong Size
+15,4869,2026-08-07,1,Arrived Late
+16,3839,2025-06-18,1,Changed Mind
+17,3873,2025-05-29,2,Arrived Late
+18,884,2025-01-12,1,Not as Described
+19,6175,2025-12-26,1,Not as Described
+20,6446,2025-06-21,2,Damaged
+21,6923,2026-06-27,1,Wrong Size
+22,6629,2025-06-13,1,Changed Mind
+23,664,2026-02-13,3,Wrong Size
+24,4538,2025-10-25,2,Changed Mind
+25,5555,2026-10-24,1,Changed Mind
+26,2475,2025-04-14,4,Not as Described
+27,3785,2025-08-31,4,Changed Mind
+28,6869,2026-02-25,2,Wrong Size
+29,11785,2025-07-19,1,Arrived Late
+30,11934,2025-09-18,3,Damaged
+31,9427,2025-10-29,1,Arrived Late
+32,2207,2026-10-17,1,Damaged
+33,3579,2025-03-11,3,Changed Mind
+34,8722,2025-07-28,1,Not as Described
+35,2647,2026-01-01,1,Changed Mind
+36,2694,2026-04-21,2,Arrived Late
+37,601,2025-08-24,1,Arrived Late
+38,6090,2025-12-12,3,Damaged
+39,192,2025-05-10,3,Arrived Late
+40,2993,2025-11-26,1,Wrong Size
+41,5777,2025-11-15,2,Not as Described
+42,8778,2026-01-26,2,Damaged
+43,1007,2025-04-01,1,Arrived Late
+44,2465,2025-07-20,1,Not as Described
+45,9146,2025-12-14,4,Changed Mind
+46,10209,2025-09-03,1,Damaged
+47,4296,2026-02-20,1,Wrong Size
+48,7016,2026-06-12,1,Wrong Size
+49,9000,2026-10-07,2,Damaged
+50,3191,2026-08-13,2,Wrong Size
+51,511,2025-05-18,1,Changed Mind
+52,5484,2026-10-06,1,Damaged
+53,3787,2025-02-01,4,Wrong Size
+54,7782,2025-03-02,1,Wrong Size
+55,8735,2026-11-30,2,Damaged
+56,10158,2026-05-11,1,Arrived Late
+57,5079,2026-03-15,1,Damaged
+58,292,2026-04-18,1,Damaged
+59,9641,2026-11-20,2,Not as Described
+60,8611,2025-08-10,1,Changed Mind
+61,6922,2025-04-10,4,Arrived Late
+62,6913,2026-06-01,1,Not as Described
+63,8271,2025-12-27,2,Arrived Late
+64,1920,2025-05-26,1,Damaged
+65,9908,2025-01-06,2,Damaged
+66,8761,2025-04-10,2,Changed Mind
+67,6358,2025-02-02,2,Changed Mind
+68,4543,2025-10-20,1,Wrong Size
+69,11363,2025-10-16,1,Arrived Late
+70,8561,2025-04-05,2,Damaged
+71,6997,2026-03-25,1,Wrong Size
+72,4573,2025-03-23,1,Arrived Late
+73,10873,2025-11-23,1,Damaged
+74,7078,2025-06-18,1,Changed Mind
+75,7111,2026-07-12,2,Wrong Size
+76,5122,2025-09-15,2,Changed Mind
+77,9314,2025-11-14,1,Arrived Late
+78,3265,2025-07-19,1,Changed Mind
+79,5961,2025-06-24,3,Wrong Size
+80,2632,2025-07-11,1,Not as Described
+81,4070,2026-08-24,2,Not as Described
+82,8560,2025-01-31,1,Not as Described
+83,5970,2025-10-03,1,Arrived Late
+84,7903,2025-07-16,2,Arrived Late
+85,11706,2025-01-10,1,Wrong Size
+86,1635,2026-03-11,2,Wrong Size
+87,2670,2026-11-30,1,Damaged
+88,2002,2026-02-17,1,Damaged
+89,10605,2025-12-30,4,Not as Described
+90,2548,2026-11-23,3,Not as Described
+91,2628,2025-07-18,1,Arrived Late
+92,10927,2025-03-15,2,Wrong Size
+93,7951,2026-05-07,1,Not as Described
+94,93,2026-04-11,2,Changed Mind
+95,1928,2025-02-02,3,Changed Mind
+96,1643,2025-04-14,1,Arrived Late
+97,9349,2025-02-06,3,Not as Described
+98,2266,2025-10-10,1,Arrived Late
+99,10589,2025-10-06,2,Not as Described
+100,10457,2025-02-21,1,Arrived Late
+101,3691,2025-03-12,1,Arrived Late
+102,5557,2026-02-15,1,Damaged
+103,7292,2025-07-29,1,Changed Mind
+104,3898,2026-04-08,1,Not as Described
+105,7952,2026-02-20,1,Wrong Size
+106,10762,2026-03-18,2,Arrived Late
+107,11719,2026-09-21,2,Changed Mind
+108,3453,2025-09-07,3,Wrong Size
+109,9781,2025-10-18,3,Not as Described
+110,3801,2026-06-21,2,Damaged
+111,3060,2025-08-21,2,Arrived Late
+112,6080,2025-08-24,3,Damaged
+113,11147,2026-11-03,2,Changed Mind
+114,639,2025-03-15,1,Arrived Late
+115,1216,2025-11-16,2,Damaged
+116,9978,2026-11-29,3,Wrong Size
+117,2837,2026-01-10,1,Changed Mind
+118,2584,2025-08-15,3,Wrong Size
+119,7785,2026-08-02,1,Damaged
+120,10803,2025-08-24,1,Wrong Size
+121,1553,2025-02-08,1,Changed Mind
+122,9417,2025-07-03,3,Arrived Late
+123,7027,2026-04-07,1,Changed Mind
+124,7728,2026-08-13,1,Wrong Size
+125,10592,2026-01-20,1,Not as Described
+126,11847,2026-06-09,1,Changed Mind
+127,218,2025-06-23,2,Damaged
+128,3685,2025-07-06,2,Changed Mind
+129,1965,2026-11-14,1,Wrong Size
+130,204,2025-03-30,3,Changed Mind
+131,5352,2026-04-09,1,Not as Described
+132,3306,2025-10-11,2,Changed Mind
+133,11822,2026-03-26,1,Not as Described
+134,8098,2026-08-02,1,Not as Described
+135,1931,2026-09-10,1,Arrived Late
+136,8670,2026-01-09,3,Changed Mind
+137,569,2025-01-31,1,Damaged
+138,9698,2026-09-06,1,Arrived Late
+139,8663,2026-06-29,3,Damaged
+140,2416,2025-11-17,3,Damaged
+141,340,2026-05-03,2,Changed Mind
+142,5148,2025-12-22,1,Arrived Late
+143,4060,2026-02-25,1,Changed Mind
+144,10767,2026-10-07,3,Wrong Size
+145,3174,2026-10-15,1,Arrived Late
+146,7493,2025-07-02,1,Arrived Late
+147,11078,2025-12-31,1,Arrived Late
+148,8082,2026-04-15,2,Changed Mind
+149,5502,2026-04-03,1,Not as Described
+150,3597,2026-08-06,4,Arrived Late
+151,1258,2026-02-17,2,Wrong Size
+152,2546,2026-09-11,2,Wrong Size
+153,8653,2026-10-23,1,Not as Described
+154,4518,2025-05-22,1,Arrived Late
+155,7322,2025-09-17,2,Not as Described
+156,9739,2025-12-22,1,Arrived Late
+157,4143,2025-12-20,3,Arrived Late
+158,4024,2025-05-29,2,Wrong Size
+159,3623,2026-09-29,1,Arrived Late
+160,1353,2025-12-26,3,Not as Described
+161,5982,2026-05-08,1,Not as Described
+162,10243,2025-04-29,1,Not as Described
+163,2327,2026-09-05,1,Changed Mind
+164,1320,2026-06-03,2,Arrived Late
+165,7113,2025-03-26,2,Damaged
+166,4216,2026-10-09,2,Wrong Size
+167,11251,2026-02-06,3,Damaged
+168,4160,2026-11-10,2,Arrived Late
+169,4684,2026-02-24,1,Arrived Late
+170,5543,2026-04-24,1,Changed Mind
+171,185,2025-04-29,1,Damaged
+172,10455,2025-09-29,1,Wrong Size
+173,7638,2025-09-10,2,Damaged
+174,11036,2026-06-16,2,Wrong Size
+175,4214,2026-04-27,2,Wrong Size
+176,3062,2026-03-15,1,Arrived Late
+177,1237,2025-02-27,1,Wrong Size
+178,7818,2026-07-18,3,Changed Mind
+179,8467,2026-09-19,1,Changed Mind
+180,8171,2026-04-07,3,Damaged
+181,8500,2025-03-08,1,Arrived Late
+182,11890,2025-10-20,1,Not as Described
+183,3718,2026-11-28,3,Wrong Size
+184,449,2025-03-08,1,Damaged
+185,813,2026-01-18,1,Arrived Late
+186,5644,2025-09-19,1,Not as Described
+187,7727,2026-04-12,2,Changed Mind
+188,5826,2025-04-10,1,Arrived Late
+189,2808,2025-06-01,1,Arrived Late
+190,5492,2025-07-29,1,Damaged
+191,8132,2026-09-27,1,Wrong Size
+192,6025,2026-01-19,1,Not as Described
+193,11209,2025-04-23,2,Wrong Size
+194,8392,2026-09-05,2,Arrived Late
+195,3136,2025-01-04,4,Not as Described
+196,6227,2026-10-23,2,Arrived Late
+197,4650,2025-11-03,3,Wrong Size
+198,9918,2025-04-23,1,Wrong Size
+199,2204,2026-09-11,2,Damaged
+200,9099,2025-07-02,1,Damaged
+201,11722,2026-06-04,1,Damaged
+202,9916,2025-09-27,1,Changed Mind
+203,6505,2026-04-08,2,Changed Mind
+204,6600,2026-08-24,2,Not as Described
+205,9141,2026-07-29,2,Changed Mind
+206,1277,2026-08-30,1,Damaged
+207,133,2025-10-03,4,Not as Described
+208,7095,2025-07-08,3,Damaged
+209,10724,2026-03-03,1,Arrived Late
+210,3752,2025-09-14,1,Not as Described
+211,135,2025-11-30,3,Arrived Late
+212,285,2025-03-02,3,Changed Mind
+213,7879,2025-05-26,1,Not as Described
+214,11142,2025-03-16,1,Changed Mind
+215,2691,2025-10-23,1,Wrong Size
+216,1587,2026-07-18,2,Damaged
+217,9158,2025-09-04,3,Not as Described
+218,2796,2025-02-18,1,Wrong Size
+219,6465,2025-04-06,1,Damaged
+220,11298,2026-09-20,2,Wrong Size
+221,5638,2025-02-28,1,Damaged
+222,4047,2026-07-16,1,Wrong Size
+223,11848,2025-07-24,1,Not as Described
+224,5500,2025-08-15,2,Wrong Size
+225,3730,2026-06-01,2,Not as Described
+226,8890,2025-11-10,1,Damaged
+227,2643,2025-09-02,1,Changed Mind
+228,1891,2025-08-05,3,Wrong Size
+229,8478,2025-09-08,1,Not as Described
+230,1772,2026-07-26,1,Changed Mind
+231,463,2026-07-20,2,Changed Mind
+232,8907,2026-06-08,1,Not as Described
+233,9215,2026-05-04,1,Wrong Size
+234,6691,2025-06-07,1,Not as Described
+235,4695,2026-10-03,2,Not as Described
+236,2230,2026-03-28,1,Arrived Late
+237,10118,2025-03-06,3,Damaged
+238,4467,2026-06-19,1,Changed Mind
+239,10916,2026-07-02,2,Arrived Late
+240,3819,2025-03-31,2,Damaged
+241,2858,2026-11-29,1,Not as Described
+242,1296,2026-12-05,1,Wrong Size
+243,4327,2025-01-20,1,Wrong Size
+244,7619,2026-11-06,1,Not as Described
+245,4782,2026-09-03,2,Arrived Late
+246,9479,2026-11-25,1,Wrong Size
+247,3736,2025-12-25,2,Arrived Late
+248,11891,2025-08-18,2,Damaged
+249,5362,2026-08-06,2,Damaged
+250,4166,2026-01-31,4,Damaged
+251,9400,2025-08-09,1,Arrived Late
+252,5016,2025-02-22,1,Wrong Size
+253,1903,2025-04-07,1,Changed Mind
+254,71,2025-04-03,1,Wrong Size
+255,10019,2026-10-07,2,Wrong Size
+256,8122,2025-08-19,3,Changed Mind
+257,6084,2026-04-17,1,Changed Mind
+258,8458,2025-04-30,2,Changed Mind
+259,7688,2025-11-04,1,Not as Described
+260,11952,2026-08-28,1,Damaged
+261,7987,2025-03-29,2,Arrived Late
+262,10903,2026-08-02,1,Arrived Late
+263,11314,2026-09-30,2,Changed Mind
+264,7125,2025-01-06,1,Changed Mind
+265,10746,2025-01-05,2,Wrong Size
+266,9671,2026-03-23,1,Arrived Late
+267,8620,2026-03-25,4,Changed Mind
+268,7887,2025-07-28,3,Not as Described
+269,9393,2026-06-12,3,Not as Described
+270,6488,2026-03-18,2,Arrived Late
+271,342,2025-03-07,1,Not as Described
+272,9178,2025-07-06,1,Not as Described
+273,969,2025-12-24,1,Arrived Late
+274,10002,2025-03-31,1,Wrong Size
+275,9659,2026-12-06,1,Changed Mind
+276,10160,2026-06-23,1,Changed Mind
+277,3349,2025-04-19,2,Not as Described
+278,6009,2025-01-06,1,Wrong Size
+279,4398,2025-09-01,1,Not as Described
+280,11474,2025-12-07,2,Not as Described
+281,7414,2026-06-28,2,Not as Described
+282,6952,2026-08-26,2,Damaged
+283,2078,2026-05-07,4,Changed Mind
+284,9863,2026-10-23,3,Damaged
+285,3459,2025-06-27,2,Wrong Size
+286,1366,2026-03-11,1,Not as Described
+287,7610,2026-01-04,1,Arrived Late
+288,10384,2026-04-24,1,Wrong Size
+289,7683,2026-02-23,1,Damaged
+290,588,2026-04-19,2,Wrong Size
+291,8029,2025-06-09,1,Damaged
+292,7324,2025-06-06,2,Arrived Late
+293,2131,2026-11-10,3,Not as Described
+294,3963,2026-06-03,2,Wrong Size
+295,10821,2025-03-16,2,Wrong Size
+296,571,2026-04-12,3,Changed Mind
+297,10955,2026-11-06,1,Arrived Late
+298,10181,2026-06-12,2,Not as Described
+299,11802,2026-01-30,2,Wrong Size
+300,7039,2026-03-20,2,Arrived Late

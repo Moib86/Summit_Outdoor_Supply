@@ -4,9 +4,10 @@ from Expected_Schema import EXPECTED_SCHEMA
 
 
 
-def validate_csv(file_path, EXPECTED_SCHEMAS=EXPECTED_SCHEMA):
+def validate_csv(file_path, file_name, EXPECTED_SCHEMAS=EXPECTED_SCHEMA):
 
-    file_name = file_path.split("/")[-1]
+    #file_name = file_path.split("/")[-1]
+    #print(file_name)
 
     if file_name not in EXPECTED_SCHEMAS:
         raise ValueError(f"No schema defined for {file_name}")
